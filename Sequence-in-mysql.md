@@ -1,4 +1,4 @@
-# Sequence in mysql
+# Sequence in mysql:
 * In MySQL, a sequence is a database object used to generate unique numeric values. 
 
 * It generates a sequence of numbers according to the defined specifications. 
@@ -7,7 +7,7 @@
 
 * Used to create Primary Key Values.
 
-# Syntax
+# Syntax:
 
 CREATE SEQUENCE sequence_name
 
